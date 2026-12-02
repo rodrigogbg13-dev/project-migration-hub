@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "portfolio-videomaking_-_Lobable.zip (index.html, script.js, style.css)",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "uploaded_file_bytes",
+    "source": "autor.jpg, sobre.jpg, 12 MP4 videos, 12 JPG thumbnails",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "schema",
+    "source": "none (static site)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "records",
+    "source": "none (static site)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "auth_identities",
+    "source": "none (static site)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "authorization",
+    "source": "none (static site)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "external_providers",
+    "source": "Google Fonts (Montserrat, Inter), WhatsApp & Instagram external links",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "public_endpoints",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "callbacks",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "webhooks",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "schedules",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "secrets",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "cutover",
+    "source": "static hosting -> Lovable",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "Publish app when ready"
+  },
+  {
+    "capability": "verification",
+    "source": "build, routes, client runtime, filter/carousel/video playback",
+    "outcome": "verify",
+    "status": "verified",
+    "next_action": "none"
+  }
+]
